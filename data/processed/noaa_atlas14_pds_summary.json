@@ -1,0 +1,46 @@
+{
+  "generated_utc": "2026-12-24T18:56:30.942835+00:00",
+  "target_crs": "EPSG:26917",
+  "corridor_wgs84_ymin_xmin_ymax_xmax": [
+    25.7615,
+    -80.1935,
+    25.7645,
+    -80.1895
+  ],
+  "buffer_meters": 75.0,
+  "osm_counts": {
+    "buildings_clipped": 39,
+    "highways_clipped": 198
+  },
+  "dem": {
+    "source_file": "USGS_1M_17_x58y285_FL_MiamiDade_D23.tif",
+    "crs": "EPSG:26917",
+    "shape_hw": [
+      486,
+      554
+    ],
+    "pixel_size_m": [
+      1.0,
+      1.0
+    ],
+    "nodata": -999999.0,
+    "overhang_trimmed_to_dem_bounds": false,
+    "valid_pixels": 260937,
+    "total_pixels": 269244,
+    "valid_pct": 96.91,
+    "elev_min_m": -0.45080968737602234,
+    "elev_max_m": 4.126102447509766,
+    "elev_mean_m": 1.5933338944851194
+  },
+  "rainfall_benchmark": {
+    "source_file": "All_Depth_English_PDS.csv",
+    "duration": "60-min",
+    "ari_years": 100,
+    "depth_inches": 5.21
+  },
+  "artifacts": {
+    "gpkg": "data\\processed\\brickell_osm_26917.gpkg",
+    "dem_tif": "data\\processed\\brickell_dem_26917_clipped.tif",
+    "overlay_qa_png": "output\\qa_alignment_overlay.png"
+  }
+}
